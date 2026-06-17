@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1 {
+    @apply text-3xl font-bold tracking-tight text-neutral-900;
+  }
+
+  h2 {
+    @apply text-2xl font-semibold tracking-tight text-neutral-900;
+  }
+
+  h3 {
+    @apply text-xl font-semibold text-neutral-800;
+  }
+
+  h4 {
+    @apply text-lg font-medium text-neutral-800;
+  }
+
+  input,
+  select,
+  textarea {
+    @apply block w-full rounded-md border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 placeholder-neutral-400
+      focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/20;
+  }
+
+  a {
+    @apply text-primary-600 underline-offset-2 hover:text-primary-700 hover:underline;
+  }
+
+  ::selection {
+    @apply bg-primary-200 text-primary-900;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-medium
+      transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-offset-2
+      disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+  }
+
+  .btn-secondary {
+    @apply btn bg-secondary-600 text-white hover:bg-secondary-700 focus:ring-secondary-500;
+  }
+
+  .btn-outline {
+    @apply btn border border-neutral-300 bg-white text-neutral-700 hover:bg-neutral-50 focus:ring-primary-500;
+  }
+
+  .btn-danger {
+    @apply btn bg-error text-white hover:bg-red-700 focus:ring-error;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-neutral-600 hover:bg-neutral-100 focus:ring-primary-500;
+  }
+
+  .card {
+    @apply rounded-card border border-neutral-200 bg-white shadow-card transition-shadow duration-200 hover:shadow-card-hover;
+  }
+
+  .alert-success {
+    @apply rounded-md border border-success/20 bg-success-light px-4 py-3 text-sm text-green-800;
+  }
+
+  .alert-warning {
+    @apply rounded-md border border-warning/20 bg-warning-light px-4 py-3 text-sm text-amber-800;
+  }
+
+  .alert-error {
+    @apply rounded-md border border-error/20 bg-error-light px-4 py-3 text-sm text-red-800;
+  }
+
+  .alert-info {
+    @apply rounded-md border border-info/20 bg-info-light px-4 py-3 text-sm text-sky-800;
+  }
+}
